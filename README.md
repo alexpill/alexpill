@@ -24,8 +24,7 @@ Freelance developer passionate about building efficient and elegant web and mobi
 
 * **Portfolio / Website:** [tore.dev](https://tore.dev)
 * **LinkedIn:** [linkedin.com/in/alexandre-pilleyre](https://www.linkedin.com/in/alexandre-pilleyre/)
-* **Email:** alexandre.pilleyre@gmail.com
-
+* **Email:** contact@tore.dev
 ---
 
 You can also find some other projects on my GitLab: [gitlab.com/alexpill](https://gitlab.com/alexpill) 🦊
