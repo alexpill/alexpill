@@ -65,4 +65,4 @@ ops       Docker  Ansible  Traefik  MinIO  Vercel  Cloudflare
 
 ### Contact
 
-contact@tore.dev · [tore.dev](https://tore.dev) · [LinkedIn](https://www.linkedin.com/in/alexandre-pilleyre/) · [GitLab](https://gitlab.com/alexpill)
+contact@tore.dev · [tore.dev](https://tore.dev) · [GitLab](https://gitlab.com/alexpill)
