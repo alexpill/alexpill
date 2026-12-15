@@ -1,34 +1,33 @@
-# Hi 👋, I'm Alexandre Pilleyre
+```
+$ finger alexpill
+Login: alexpill                         Name: Alexandre Pilleyre
+Directory: /home/alexpill               Site: tore.dev
+Plan:
+  Freelance developer. Web, mobile, and the backend in between.
+  I like small, sharp tools and code that stays boring in production.
+```
 
-Freelance developer passionate about building efficient and elegant web and mobile applications. I enjoy transforming complex ideas into simple, intuitive solutions.
+### Now
 
----
+- Building [Kuneko](https://kuneko.app), an end-to-end encrypted co-parenting app
+  (Expo, Rust/Axum, Signal Protocol).
+- Taking freelance work under [TORE.dev](https://tore.dev).
 
-### ✨ Core Skills
+### Selected work
 
-* **Frontend Web:** React, TypeScript, Next.js, Tailwind CSS
-* **Mobile:** React Native, Expo
-* **Backend & Others:** Rust, Python, C++, Docker
+- [andesite-archi.fr](https://andesite-archi.fr): site for an architecture firm. Astro, headless CMS.
+- [thierry-roy.com](https://thierry-roy.com): artist portfolio and shop. Next.js, Postgres, self-hosted.
+- [tore.dev](https://tore.dev): my own site. Next.js, bilingual.
 
----
+### Tools
 
-### 🚀 What I'm Currently Working On
+```
+web      TypeScript, React, Next.js, Astro, Tailwind
+mobile   React Native, Expo
+backend  Rust, Node, Python, PostgreSQL
+ops      Docker, Ansible, Traefik, a dedicated box at OVH
+```
 
-* Available for freelance missions in web (React/TypeScript) and mobile (React Native) development.
-* Capable of delivering complete fullstack solutions.
-* Actively exploring the potential of Rust for high-performance backend applications.
+### Contact
 
----
-
-### 📫 How to Reach Me
-
-* **Portfolio / Website:** [tore.dev](https://tore.dev)
-* **LinkedIn:** [linkedin.com/in/alexandre-pilleyre](https://www.linkedin.com/in/alexandre-pilleyre/)
-* **Email:** contact@tore.dev
----
-
-You can also find some other projects on my GitLab: [gitlab.com/alexpill](https://gitlab.com/alexpill) 🦊
-
----
-
-Feel free to contact me if you have a project in mind or just want to talk tech!
+contact@tore.dev · [tore.dev](https://tore.dev) · [LinkedIn](https://www.linkedin.com/in/alexandre-pilleyre/) · [GitLab](https://gitlab.com/alexpill)
